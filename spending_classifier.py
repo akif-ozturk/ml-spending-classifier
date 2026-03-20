@@ -1,11 +1,12 @@
+
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score
-
-# 1) Veri
+def main():
+    # 1) Veri
 df = pd.DataFrame({
     "yas": [25, 32, 40, 28, 35, 45, 23, 50, 29, 38],
     "harcama": [5000, 3000, 8000, 4000, 7000, 9000, 2000, 10000, 4500, 8500]
@@ -49,3 +50,15 @@ yeni_olasilik = pipeline.predict_proba(yeni_veri)
 
 print("Yeni tahminler:", yeni_tahmin)
 print("Yeni olasılıklar:", yeni_olasilik)
+
+
+if __name__ == "main__":
+    main()
+# 1. Create dataset
+    # 2. Create target
+    # 3. Split data
+    # 4. Build pipeline
+    # 5. Train model
+    # 6. Predict
+    # 7. Evaluate
+    # 8. New predictions
